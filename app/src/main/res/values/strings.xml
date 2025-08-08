@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LabMenusyFragments</string>
+    <string name="nombre_hint">Nombre</string>
+    <string name="correo_hint">Correo</string>
+    <string name="mensaje_hint">Mensaje</string>
+    <string name="btn_enviar">Enviar Comentario</string>
+
+    <string name="error_nombre_vacio">Por favor, ingresa tu nombre</string>
+    <string name="error_correo_vacio">Por favor, ingresa tu correo</string>
+    <string name="error_correo_invalido">Correo no válido</string>
+    <string name="error_mensaje_vacio">Por favor, escribe tu mensaje</string>
+
+    <string name="enviando">Enviando mensaje...</string>
+
+    <string name="mensaje_enviado">Mensaje enviado correctamente</string>
+</resources>
